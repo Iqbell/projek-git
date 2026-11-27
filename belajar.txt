@@ -1,0 +1,3 @@
+
+Ini latihan Git dan GitHub.
+Hari ini belajar membuat perubahan.
