@@ -1,0 +1,2 @@
+Ini projek latihan branch Git.
+Belajar branch dan merge.
